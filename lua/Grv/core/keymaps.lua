@@ -95,3 +95,17 @@ vim.keymap.set("n", "<leader>lx", function()
     })
 end, { desc = "Toggle LSP diagnostics" })
 
+
+vim.keymap.set("n", "<leader>t", function()
+  vim.fn.system({
+    "tmux",
+    "split-window",
+    "-h",
+    "-c",
+    vim.fn.getcwd(),
+  })
+end, { desc = "tmux pane in nvim cwd" })
+--Java Keymaps
+vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, {
+    desc = "LSP Code Action",
+})

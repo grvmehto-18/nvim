@@ -2,7 +2,6 @@ return {
   {
     "nvim-treesitter/nvim-treesitter",
     -- Use latest main branch
-    branch = "main",
     build = ":TSUpdate",
     event = { "BufReadPre", "BufNewFile" },
     opts = {
@@ -74,9 +73,6 @@ return {
         },
       },
     },
-    config = function(_, opts)
-      require("nvim-treesitter.configs").setup(opts)
-    end,
   },
 
   -- Optional: Auto-close and auto-rename tags for HTML/JSX/TSX

@@ -200,5 +200,9 @@ return {
         vim.lsp.enable("gopls")
         vim.lsp.enable("astro")
         vim.lsp.enable("tailwindcss")
+        vim.lsp.enable("lua_ls");
+        vim.lsp.enable("jdtls");
+        vim.lsp.enable("rust_analyzer");
+
     end,
 }
