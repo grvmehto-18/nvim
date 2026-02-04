@@ -154,7 +154,7 @@ return {
             { "<leader>ps", function() require("snacks").picker.grep({
                 hidden = true,
                 ignored = false,
-            }) end, desc = "Grep word" },
+           }) end, desc = "Grep word" },
             { "<leader>pws", function() require("snacks").picker.grep_word() end, desc = "Search Visual selection or Word", mode = { "n", "x" } },
             { "<leader>pk", function() require("snacks").picker.keymaps({ layout = "ivy" }) end, desc = "Search Keymaps (Snacks Picker)" },
 

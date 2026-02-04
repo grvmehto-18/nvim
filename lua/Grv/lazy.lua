@@ -14,7 +14,7 @@ vim.opt.rtp:prepend(lazypath)
 require("lazy").setup(
     {
         { import = "Grv.plugins" },
-        { import = "Grv.plugins.lsp" },
+       -- { import = "Grv.plugins.lsp" },
     },
     {
         checker = {
