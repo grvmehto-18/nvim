@@ -31,6 +31,10 @@ return {
         "typescript",
         "vim",
         "yaml",
+        "jsx",
+        "sh",
+        "xml",
+        "yml",
       },
       highlight = {
         enable = true,
